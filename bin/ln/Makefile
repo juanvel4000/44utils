@@ -1,0 +1,46 @@
+.POSIX:
+
+SHELL = /bin/sh
+
+CC = cc
+
+INSTALL = install
+INSTALL_PROGRAM = install -m 755
+INSTALL_DATA = install -m 644
+
+CFLAGS = -g
+CPPFLAGS =
+LDFLAGS =
+
+.SUFFIXES:
+.SUFFIXES: .c
+
+PROGNAME = ln
+MANPAGE = $(PROGNAME).1
+SYMLINK_7 = symlink.7
+
+PREFIX = /usr
+SHAREDIR = $(PREFIX)/share
+BINDIR = $(PREFIX)/bin
+MANDIR = $(SHAREDIR)/man
+MAN1DIR = $(MANDIR)/man1
+MAN7DIR = $(MANDIR)/man7
+DESTDIR =
+
+all: $(PROGNAME)
+
+$(PROGNAME): $(PROGNAME).c
+	$(CC) $(CPPFLAGS) $(CFLAGS) $(PROGNAME).c -o $(PROGNAME) $(LDFLAGS)
+
+clean:
+	rm -f $(PROGNAME)
+
+install: $(PROGNAME) $(MANPAGE)
+	$(INSTALL) -d "$(DESTDIR)$(MAN1DIR)" "$(DESTDIR)$(BINDIR)" "$(DESTDIR)$(MAN7DIR)"
+	$(INSTALL_PROGRAM) $(PROGNAME) "$(DESTDIR)$(BINDIR)"
+	$(INSTALL_DATA) $(SYMLINK_7) "$(DESTDIR)$(MAN7DIR)"
+	$(INSTALL_DATA) $(MANPAGE) "$(DESTDIR)$(MAN1DIR)"
+
+install-strip:
+	$(MAKE) INSTALL_PROGRAM="$(INSTALL_PROGRAM) -s" \
+	    install

@@ -1,6 +1,6 @@
 .POSIX:
 
-SUBDIRS = cat echo
+SUBDIRS = cat echo ln
 
 all:
 	for dir in $(SUBDIRS); do \
