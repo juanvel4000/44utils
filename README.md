@@ -1,0 +1,18 @@
+# 44utils
+
+portable versions of [4.4BSD-Lite2](https://docs.freebsd.org/en/books/design-44bsd/) user utilities, faithfully preserving the original CSRG code.
+
+## project status
+
+44utils is **not yet production-ready** for real-world usage.
+
+- [CHANGELOG.md](CHANGELOG.md) — release history
+- [CONTRIBUTING.md](CONTRIBUTING.md) — how to report bugs and send patches
+
+## license
+
+Original source files retain their respective copyright notices and license terms, including those of The Regents of the University of California.
+
+Original modifications and contributions made specifically for 44utils are licensed under [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](LICENSE).
+
+See individual source files for their applicable licensing terms.
