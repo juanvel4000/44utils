@@ -2,6 +2,8 @@
 
 portable versions of [4.4BSD-Lite2](https://docs.freebsd.org/en/books/design-44bsd/) user utilities, faithfully preserving the original CSRG code.
 
+the [github.com/sergev/4.4BSD-Lite2](https://github.com/sergev/4.4BSD-Lite2) repository contains a mirror of the original source code.
+
 ## quick start
 
 ```sh

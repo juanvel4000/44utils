@@ -1,0 +1,7 @@
+install_man('assert.3')
+install_man('bitstring.3')
+install_man('end.3')
+install_man('intro.3')
+install_man('meson.build')
+install_man('queue.3')
+install_man('stdarg.3')
