@@ -16,4 +16,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - port `pwcache` under `libpwcache`
 - preserve `man1`, `man3`, `man4`, `man5`, `man7`, and `man8` manual pages from `share/man`
 - preserve `web` dictionary from `share/dict`
+- preserve `misc` files from `share/misc`
 - drop make for meson
