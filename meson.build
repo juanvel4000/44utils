@@ -21,5 +21,6 @@ endif
 
 subdir('lib')
 subdir('bin')
+subdir('usr.bin')
 subdir('share')
 subdir('admin')
