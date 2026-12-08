@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- port `basename`, `banner`, `biff`, `cal`, `col`, `colrm`, `column`, `comm`, `cut`, `dirname`, `du`, `env`, `expand`, `false`, `head`, `id`, `jot`, `lam`, `logname`, `nice`, `nohup`, `paste`, `patch`, and `printenv` from `usr.bin`
+- port `basename`, `banner`, `biff`, `cal`, `col`, `colrm`, `column`, `comm`, `cut`, `dirname`, `du`, `env`, `expand`, `false`, `head`, `id`, `jot`, `lam`, `logname`, `nice`, `nohup`, `paste`, `patch`, `printenv`, and `printf` from `usr.bin`
 - port `getbsize` under `libgetbsize`
 
 ## [0.1.0] - 2026-12-07
