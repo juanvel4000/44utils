@@ -26,7 +26,7 @@ option(
     description: 'build and install the usr.bin directory',
 )
 
-options(
+option(
     'games',
     type: 'feature',
     value: 'enabled',
