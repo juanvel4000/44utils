@@ -29,6 +29,7 @@ meson install -C build
 | `usrbin` | build and install the `usr.bin/` directory | feature | `enabled` |
 | `share`  | build and install the `share/` directory   | feature | `enabled` |
 | `admin`  | build and install the `admin/` directory   | feature | `enabled` |
+| `games`  | build and install the `games/` directory   | feature | `enabled` |
 
 > set them with, e.g.:
 >

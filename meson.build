@@ -38,3 +38,7 @@ endif
 if get_option('admin').enabled()
     subdir('admin')
 endif
+
+if get_option('games').enabled()
+    subdir('games')
+endif

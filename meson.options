@@ -25,3 +25,10 @@ option(
     value: 'enabled',
     description: 'build and install the usr.bin directory',
 )
+
+options(
+    'games',
+    type: 'feature',
+    value: 'enabled',
+    description: 'build and install the games directory',
+)
