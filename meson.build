@@ -19,8 +19,22 @@ if cc.has_function('setgroupent', prefix: '#include <grp.h>')
     add_project_arguments('-DHAVE_SETGROUPENT', language: 'c')
 endif
 
-subdir('lib')
-subdir('bin')
-subdir('usr.bin')
-subdir('share')
-subdir('admin')
+if get_option('bin').enabled() or get_option('usrbin').enabled()
+    subdir('lib')
+endif
+
+if get_option('bin').enabled()
+    subdir('bin')
+endif
+
+if get_option('usrbin').enabled()
+    subdir('usr.bin')
+endif
+
+if get_option('share').enabled()
+    subdir('share')
+endif
+
+if get_option('admin').enabled()
+    subdir('admin')
+endif

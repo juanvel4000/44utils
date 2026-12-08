@@ -21,17 +21,32 @@ meson compile -C build
 meson install -C build
 ```
 
+### build options
+
+| option   | description                                | type    | default   |
+| -------- | ------------------------------------------ | ------- | --------- |
+| `bin`    | build and install the `bin/` directory     | feature | `enabled` |
+| `usrbin` | build and install the `usr.bin/` directory | feature | `enabled` |
+| `share`  | build and install the `share/` directory   | feature | `enabled` |
+| `admin`  | build and install the `admin/` directory   | feature | `enabled` |
+
+> set them with, e.g.:
+>
+> ```sh
+> meson setup build -Dbin=enabled -Dusrbin=enabled -Dshare=disabled -Dadmin=disabled
+> ```
+
 ## project status
 
 44utils is **not yet production-ready** for real-world usage.
 
-- [CHANGELOG.md](CHANGELOG.md) — release history
-- [CONTRIBUTING.md](CONTRIBUTING.md) — how to report bugs and send patches
+- [CHANGELOG.md](./CHANGELOG.md) — release history
+- [CONTRIBUTING.md](./CONTRIBUTING.md) — how to report bugs and send patches
 
 ## license
 
 Original source files retain their respective copyright notices and license terms, including those of The Regents of the University of California.
 
-Original modifications and contributions made specifically for 44utils are licensed under [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](LICENSE).
+Original modifications and contributions made specifically for 44utils are licensed under [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](./LICENSE).
 
 See individual source files for their applicable licensing terms.

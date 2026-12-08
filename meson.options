@@ -1,0 +1,27 @@
+option(
+    'admin',
+    type: 'feature',
+    value: 'enabled',
+    description: 'build and install the admin directory',
+)
+
+option(
+    'bin',
+    type: 'feature',
+    value: 'enabled',
+    description: 'build and install the bin directory',
+)
+
+option(
+    'share',
+    type: 'feature',
+    value: 'enabled',
+    description: 'build and install the share directory',
+)
+
+option(
+    'usrbin',
+    type: 'feature',
+    value: 'enabled',
+    description: 'build and install the usr.bin directory',
+)
