@@ -2,6 +2,14 @@
 
 portable versions of [4.4BSD-Lite2](https://docs.freebsd.org/en/books/design-44bsd/) user utilities, faithfully preserving the original CSRG code.
 
+## quick start
+
+```sh
+meson setup build
+meson compile -C build
+meson install -C build
+```
+
 ## project status
 
 44utils is **not yet production-ready** for real-world usage.
