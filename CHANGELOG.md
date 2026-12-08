@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.0] - 2026-12-07
 
 ### Added
 
@@ -15,8 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - port `strmode` under `libstrmode`
 - port `pwcache` under `libpwcache`
 - preserve `man1`, `man3`, `man4`, `man5`, `man7`, and `man8` manual pages from `share/man`
-- preserve `web` dictionary from `share/dict`
+- preserve `web2` dictionary data from `share/dict`
 - preserve `misc` files from `share/misc`
 - preserve `admin/style` files from `admin`
 - preserve `skel` from `share/skel`
+
+### Changed
+
 - drop make for meson
