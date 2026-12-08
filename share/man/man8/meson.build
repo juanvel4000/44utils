@@ -1,6 +1,5 @@
 install_man('adduser.8')
 install_man('intro.8')
 install_man('makedev.8')
-install_man('meson.build')
 install_man('rc.8')
 install_man('sticky.8')
