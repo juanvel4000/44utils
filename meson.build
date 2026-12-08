@@ -3,7 +3,7 @@ project(
   'c',
   version: files('VERSION'),
   default_options: ['warning_level=3', 'werror=false', 'c_std=c89'],
-  meson_version: '>=1.1',
+  meson_version: '>=1.12',
 )
 
 add_project_arguments('-D_XOPEN_SOURCE=700', language: 'c')
