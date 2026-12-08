@@ -9,4 +9,5 @@ project(
 add_project_arguments('-D_XOPEN_SOURCE=700', language: 'c')
 add_project_arguments('-D_DEFAULT_SOURCE', language: 'c')
 
+subdir('lib')
 subdir('bin')

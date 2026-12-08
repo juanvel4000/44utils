@@ -10,5 +10,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - add basic project structure
-- port `cat`, `echo`, `ln`, `pwd`, `sync`, `hostname`, `rmdir`, and `sleep`
+- port `cat`, `echo`, `ln`, `pwd`, `sync`, `hostname`, `rmdir`, `sleep`, and `chmod`
+- port `setmode` under `libsetmode`
 - drop make for meson
