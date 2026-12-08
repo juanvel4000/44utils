@@ -21,3 +21,4 @@ endif
 
 subdir('lib')
 subdir('bin')
+subdir('share')

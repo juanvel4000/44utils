@@ -14,4 +14,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - port `setmode` under `libsetmode`
 - port `strmode` under `libstrmode`
 - port `pwcache` under `libpwcache`
+- preserve `man1` manual pages from `share/man`
 - drop make for meson
