@@ -18,4 +18,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - preserve `web` dictionary from `share/dict`
 - preserve `misc` files from `share/misc`
 - preserve `admin/style` files from `admin`
+- preserve `skel` from `share/skel`
 - drop make for meson
