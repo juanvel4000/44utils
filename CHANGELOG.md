@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - port `basename`, `banner`, `biff`, `cal`, `col`, `colrm`, `column`, `comm`, `cut`, `dirname`, `du`, `env`, `expand`, `false`, `head`, `id`, `jot`, `lam`, `logname`, `nice`, `nohup`, `paste`, `patch`, `printenv`, `printf`, `shar`, `size`, `soelim`, `strings`, `tee`, `time`, `tr`, `true`, `tty`, `yacc`, and `yes` from `usr.bin`
-- port `random`, `pig`, and `number` from `games`
+- port `random`, `pig`, `number`, and `morse` from `games`
 - port `getbsize` under `libgetbsize`
 - add a build dependencies section to `README.md`
 - add basic build options
