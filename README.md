@@ -4,6 +4,15 @@ portable versions of [4.4BSD-Lite2](https://docs.freebsd.org/en/books/design-44b
 
 the [github.com/sergev/4.4BSD-Lite2](https://github.com/sergev/4.4BSD-Lite2) repository contains a mirror of the original source code.
 
+## build dependencies
+
+- meson `>=1.12`
+- a meson backend (e.g. ninja)
+- a C compiler (`gcc` is preferred)
+- a POSIX-compliant libc (e.g. `musl-libc`)
+
+> note: clang might not work in some systems
+
 ## quick start
 
 ```sh

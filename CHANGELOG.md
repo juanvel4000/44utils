@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - port `basename`, `banner`, `biff`, `cal`, `col`, `colrm`, `column`, `comm`, `cut`, `dirname`, `du`, `env`, `expand`, `false`, `head`, `id`, `jot`, `lam`, `logname`, `nice`, `nohup`, `paste`, `patch`, `printenv`, `printf`, `shar`, `size`, `soelim`, `strings`, `tee`, `time`, `tr`, `true`, and `tty` from `usr.bin`
 - port `getbsize` under `libgetbsize`
+- add a build dependencies section to `README.md`
 
 ## [0.1.0] - 2026-12-07
 
